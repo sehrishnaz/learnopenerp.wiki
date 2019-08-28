@@ -1,0 +1,1 @@
+Hello guys how are you, and i hope you will be fine !!! In my previous post you learned how to install "Odoo" and "wkhtmltopdf" on windows platform. Today you will learn [Database Management](https://goo.gl/9e4B1X) or how to create new database and how to manage it.
