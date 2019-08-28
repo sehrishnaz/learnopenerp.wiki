@@ -1,2 +1,1 @@
-# What is Odoo?
 OpenERP was founded in 2005 by Fabien Pinckaers, the CEO of **OpenERP**. Fabien's vision was that Open Source provided a better way to meet customers' expectations. **Odoo / OpenERP** is a inclusive collection of business applications including Warehouse management, Sales, Manufacturing, Financial management CRM, Project management, and Human Resources just to name a few. **Odoo / OpenERP** offer thousand of modules. **Odoo / OpenERP** is one of the most used open source solution in the world. Read more about [Odoo](https://goo.gl/UGHY72) 
