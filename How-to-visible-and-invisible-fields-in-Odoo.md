@@ -1,0 +1,1 @@
+Today you will learn how to visible and invisible Odoo fields. Here I am trying to make a field visible and invisible in Odoo wizard when "All" is checked or unchecked. Read more about **[How to visible and invisible fields in Odoo](https://goo.gl/BCxCpk)**
