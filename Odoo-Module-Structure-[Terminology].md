@@ -1,0 +1,1 @@
+**Odoo modules** can either add brand new business logic to an Odoo system, or alter and extend existing business logic: a module can be created to add your country's accounting rules to Odoo's generic accounting support, while the next module adds support for real-time visualization of a bus fleet. Read more about [Odoo Module Structure [Terminology]](https://goo.gl/cPZ6gM)
