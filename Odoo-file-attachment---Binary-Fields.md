@@ -1,0 +1,1 @@
+Binary Fields Store file encoded in base64 in bytea column in your created table. For example I have a table and the last column of the table shows binary data. Read more about [Odoo file attachment - Binary Fields](https://goo.gl/2JAxhD)
