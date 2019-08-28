@@ -1,0 +1,1 @@
+There are multiple ways to [Install Odoo](https://goo.gl/vjzEoH), depending on the intended use case.
