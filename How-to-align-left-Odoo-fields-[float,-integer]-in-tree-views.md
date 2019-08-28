@@ -1,0 +1,1 @@
+Hello guys how are you!!! I hope you will be fine. As we know that **Odoo fields** such as numbers (float and integer) are right aligned in tree / list views. In this tutorial you will learn [how to align left these fields](https://goo.gl/Wz5KEW).
