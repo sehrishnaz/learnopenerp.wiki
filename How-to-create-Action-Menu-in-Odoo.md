@@ -1,0 +1,1 @@
+Hello guys how are you, I hope you will be fine and also enjoying this tutorial!!! In my previous post you learned about [creating and installing a module in odoo](https://goo.gl/cgJZr7).Today you will learn how to create an action menu. Before going to start our lesson we need to know about "[Action Menus](https://goo.gl/UnHzS8)".
