@@ -1,0 +1,1 @@
+Hello how are you guys, I hope you will be fine and also enjoying this tutorial!!! In my previous post you learned what is "Odoo Modules" and its component in detail. Now the time comes to [create our first module from scratch](https://goo.gl/cgJZr7).
