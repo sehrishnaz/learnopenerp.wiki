@@ -1,0 +1,1 @@
+To day you will learn how to create custom reports in Odoo using QWEB reporting engine. In this post we will learn [how to create simple custom reports and its template](https://goo.gl/KZEo8X).
