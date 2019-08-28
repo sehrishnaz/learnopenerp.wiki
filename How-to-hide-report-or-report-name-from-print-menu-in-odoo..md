@@ -1,0 +1,1 @@
+[How to hide report or report name from print menu in odoo.](https://goo.gl/i3d4Cb)
