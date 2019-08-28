@@ -1,0 +1,1 @@
+Today you will learn how to create a dependent drop down (many2one) fields in Odoo. For example I have two many2one fields (campus_id and department_id), and we want to change the department on the basis of campus field. Read more about **[Onchange in Odoo](https://goo.gl/CBP9og)**
