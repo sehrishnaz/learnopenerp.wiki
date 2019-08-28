@@ -1,0 +1,1 @@
+In this post you will learn how to display the value of two columns in many2one fields in OpenErp. In Odoo many2one fields mean selection field and by default value of  "name" field shows in many2one field or selection field in another module. Read more about **[name_get()](https://goo.gl/8tYbcU)**
