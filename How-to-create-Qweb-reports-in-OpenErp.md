@@ -1,0 +1,1 @@
+In this post you will learn how to create a report in odoo from scratch using [Qweb reporting engine](https://goo.gl/KZEo8X). In this report will use group by for grouping some data and display in report. Read more about **[How to create Qweb reports in OpenErp](https://goo.gl/tg2Zyp)**
