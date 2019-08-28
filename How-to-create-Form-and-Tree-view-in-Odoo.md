@@ -1,0 +1,1 @@
+Odoo have several types of views, but there are three commonly used views. Which are "List, Form and Search View". List view also know as "Tree". Read more about **[Views](https://goo.gl/pZpTVu)**
