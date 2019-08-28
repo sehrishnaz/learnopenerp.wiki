@@ -1,0 +1,1 @@
+Problem: We know that in Odoo search is available only on "name" field. For example here is many2one field named "section". And we are enable to search on those field because this field is the combination of two field subject name and section name. Read more about **[name_search method in odoo](https://goo.gl/7PHhPP)**
