@@ -1,0 +1,1 @@
+In Odoo/OpenERP we can inherit or use existing modules **[object/class/model](https://goo.gl/81ziUg)** and views. We can also inherit single field of existing modules. The question is why we need such inheritance. Read more about **[Inheritance in Views - Odoo](https://goo.gl/4Zyc9d)**
