@@ -1,0 +1,1 @@
+To get parent value in one2many we may use context in XML. First of all I will define you the problem statement that why we need this scenario. And using context in xml what we could achieve. Read more about **[How to use context in odoo](https://goo.gl/JmQRKw)**
