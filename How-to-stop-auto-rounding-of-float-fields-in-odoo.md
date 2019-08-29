@@ -1,0 +1,1 @@
+[How to stop auto rounding of float fields in odoo](https://goo.gl/groZgT)
