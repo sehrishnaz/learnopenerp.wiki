@@ -1,0 +1,1 @@
+In this article you will learn how to override Odoo methods. I will show you how to override Odoo Create, Write and Unlink method. Here the question is why we need to override these (create, write and unlink) methods. Read more about**[Override odoo functions (create, write and unlink)](https://goo.gl/4BkizH)**
