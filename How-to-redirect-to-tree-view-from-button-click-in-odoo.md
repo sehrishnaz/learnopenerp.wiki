@@ -1,0 +1,1 @@
+Today you will learn how to redirect to **[tree view](https://goo.gl/pZpTVu)** from button click in odoo. In this tutorial I will create a button in xml and method for that button in py. Read more about **[How to redirect to tree view from button click in odoo](https://goo.gl/Baw9Zt)**
