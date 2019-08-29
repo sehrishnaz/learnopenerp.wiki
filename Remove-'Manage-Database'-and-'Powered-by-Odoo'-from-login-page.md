@@ -1,0 +1,1 @@
+In this article I will teach you how to remove 'Manage **[Database](https://goo.gl/9e4B1X)**' and 'Powered by Odoo' from odoo login page. Remember we are not going to remove 'Powered by Odoo' from below the menu on left side bar of odoo interface. Read more about [Remove 'Manage Database' and 'Powered by Odoo' from login page](https://goo.gl/U97uZy)
