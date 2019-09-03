@@ -1,0 +1,1 @@
+In this article I will show you how to create a many2many **[field](https://goo.gl/81ziUg)** in odoo. I will also show you guys how to filter many2many field using **[domain](https://goo.gl/CBP9og)**. You can also learn how to set default value on many2many field. Read more about **[Add domain on many2many field in odoo](http://bit.ly/2DarOfB)**
