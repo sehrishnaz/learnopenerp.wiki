@@ -1,0 +1,1 @@
+Today I am going to show you how to configure PyCharm with Odoo. PyCharm is an IDE, than can be used for development purpose. You can configure PyCharm with Odoo in Windows, Linux and mc operating systems. Read more about **[Configure PyCharm with Odoo](http://learnopenerp.blogspot.com/2019/10/configure-pycharm-with-odoo.html)**
