@@ -1,0 +1,1 @@
+Today I am going to discuss about configuration file in odoo, and how to get the parameters defined in this file in our code. Read more about **[Odoo Configuration File](http://learnopenerp.blogspot.com/2019/10/odoo-configuration-file.html)**
