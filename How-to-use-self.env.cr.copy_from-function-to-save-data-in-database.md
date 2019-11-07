@@ -1,0 +1,1 @@
+In this tutorial I will show you how to save or insert data into the **[database](https://goo.gl/9e4B1X)** table using odoo "copy_from" function. Odoo provide this "copy_from" function in "self.env.cr" (current database courser). Read more about **[copy_from](http://learnopenerp.blogspot.com/2019/10/how-to-use-self-env-cr-copy-from-to-save-data-in-database.html)**
