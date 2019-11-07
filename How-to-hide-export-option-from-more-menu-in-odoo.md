@@ -1,0 +1,1 @@
+In this article I will show you how to hide export option from more **[menu in odoo](https://goo.gl/UnHzS8)**. Follow below steps to hide export option from more menu. Read more about **[How to hide export option from more menu in odoo](http://learnopenerp.blogspot.com/2019/03/how-to-hide-export-option-from-more-menu-in-odoo.html)**
