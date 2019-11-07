@@ -1,0 +1,1 @@
+In this tutorial I will show you how to connect odoo by using XML-RPC. Before going directly into code I have to tell you about XML-RPC. Read more about **[Connecting to odoo using XML-RPC](http://learnopenerp.blogspot.com/2019/10/connecting-to-odoo-using-xml-rpc.html)**
