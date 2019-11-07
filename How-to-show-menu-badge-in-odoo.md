@@ -1,0 +1,1 @@
+In odoo you can add easily **[menu](https://goo.gl/UnHzS8)** badges on menu items. Odoo provides a best and very easy way to do that. You can add numeric values next to the menu items through few lines of code. Read more about **[How to show menu badge in odoo](http://learnopenerp.blogspot.com/2019/05/how-to-show-menu-badge-in-odoo.html)**
