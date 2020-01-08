@@ -1,0 +1,1 @@
+I am going to show you how to open an odoo wizard on button click. To achieve this you need to follow below steps. Read more about **[How to open a wizard when clicking on button in odoo](http://learnopenerp.blogspot.com/2020/01/open-wizard-on-button-click-in-odoo.html)**
