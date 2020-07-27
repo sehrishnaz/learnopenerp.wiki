@@ -1,0 +1,1 @@
+In this tutorial I am going to show you how to write binary field data into zip file and download it on Odoo button click event. Read more about [Write binary data into zip file and downlaod it on button click in odoo](http://learnopenerp.blogspot.com/2020/06/write-binary-data-nto-zip-file-and-downlaod-it-on-button-click-in-odoo.html)
