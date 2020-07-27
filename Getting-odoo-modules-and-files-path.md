@@ -1,0 +1,1 @@
+In this tutorial I am going to show you how to get working module directory, sub directories and file path. To get path of a module we have to import python standard library named os. Read more in detail [Getting odoo modules and files path ](http://learnopenerp.blogspot.com/2020/06/getting-odoo-modules-and-files-path.html)
