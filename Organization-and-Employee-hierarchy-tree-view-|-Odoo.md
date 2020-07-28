@@ -1,0 +1,1 @@
+In this article you will learn how to show employee hierarchy like tree data structure for manage and employee. Read more in detail [Organization and Employee hierarchy tree view | Odoo](http://learnopenerp.blogspot.com/2020/07/create-organization-employee-hierarchy-tree-view-in-odoo.html)
